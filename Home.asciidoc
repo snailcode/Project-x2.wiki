@@ -1,3 +1,10 @@
+ifdef::env-github[]
+:imagesdir: https://github.com/snailcode/Project-x2/blob/master/Bantumi/res/drawable-hdpi/
+endif::[]
+ifndef::env-github[]
+:imagesdir: ./
+endif::[]
+
 |============================
- | image:https://github.com/snailcode/Project-x2/blob/master/Bantumi/res/drawable-hdpi/Szenenwechsel.gif[]
+ | image:Szenenwechsel.gif[]
 |============================
